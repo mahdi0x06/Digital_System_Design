@@ -1,0 +1,1112 @@
+$date
+	Sun Jun 21 19:01:45 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var integer 32 ! i [31:0] $end
+$scope module uut $end
+$scope module b1_0 $end
+$var wire 16 " A_imag [15:0] $end
+$var wire 16 # A_real [15:0] $end
+$var wire 16 $ B_imag [15:0] $end
+$var wire 16 % B_real [15:0] $end
+$var wire 16 & W_imag [15:0] $end
+$var wire 16 ' W_real [15:0] $end
+$var reg 16 ( B_W_imag [15:0] $end
+$var reg 16 ) B_W_real [15:0] $end
+$var reg 16 * X_imag [15:0] $end
+$var reg 16 + X_real [15:0] $end
+$var reg 16 , Y_imag [15:0] $end
+$var reg 16 - Y_real [15:0] $end
+$var reg 32 . mul_i1 [31:0] $end
+$var reg 32 / mul_i2 [31:0] $end
+$var reg 32 0 mul_r1 [31:0] $end
+$var reg 32 1 mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_1 $end
+$var wire 16 2 A_imag [15:0] $end
+$var wire 16 3 A_real [15:0] $end
+$var wire 16 4 B_imag [15:0] $end
+$var wire 16 5 B_real [15:0] $end
+$var wire 16 6 W_imag [15:0] $end
+$var wire 16 7 W_real [15:0] $end
+$var reg 16 8 B_W_imag [15:0] $end
+$var reg 16 9 B_W_real [15:0] $end
+$var reg 16 : X_imag [15:0] $end
+$var reg 16 ; X_real [15:0] $end
+$var reg 16 < Y_imag [15:0] $end
+$var reg 16 = Y_real [15:0] $end
+$var reg 32 > mul_i1 [31:0] $end
+$var reg 32 ? mul_i2 [31:0] $end
+$var reg 32 @ mul_r1 [31:0] $end
+$var reg 32 A mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_2 $end
+$var wire 16 B A_imag [15:0] $end
+$var wire 16 C A_real [15:0] $end
+$var wire 16 D B_imag [15:0] $end
+$var wire 16 E B_real [15:0] $end
+$var wire 16 F W_imag [15:0] $end
+$var wire 16 G W_real [15:0] $end
+$var reg 16 H B_W_imag [15:0] $end
+$var reg 16 I B_W_real [15:0] $end
+$var reg 16 J X_imag [15:0] $end
+$var reg 16 K X_real [15:0] $end
+$var reg 16 L Y_imag [15:0] $end
+$var reg 16 M Y_real [15:0] $end
+$var reg 32 N mul_i1 [31:0] $end
+$var reg 32 O mul_i2 [31:0] $end
+$var reg 32 P mul_r1 [31:0] $end
+$var reg 32 Q mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_3 $end
+$var wire 16 R A_imag [15:0] $end
+$var wire 16 S A_real [15:0] $end
+$var wire 16 T B_imag [15:0] $end
+$var wire 16 U B_real [15:0] $end
+$var wire 16 V W_imag [15:0] $end
+$var wire 16 W W_real [15:0] $end
+$var reg 16 X B_W_imag [15:0] $end
+$var reg 16 Y B_W_real [15:0] $end
+$var reg 16 Z X_imag [15:0] $end
+$var reg 16 [ X_real [15:0] $end
+$var reg 16 \ Y_imag [15:0] $end
+$var reg 16 ] Y_real [15:0] $end
+$var reg 32 ^ mul_i1 [31:0] $end
+$var reg 32 _ mul_i2 [31:0] $end
+$var reg 32 ` mul_r1 [31:0] $end
+$var reg 32 a mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_4 $end
+$var wire 16 b A_imag [15:0] $end
+$var wire 16 c A_real [15:0] $end
+$var wire 16 d B_imag [15:0] $end
+$var wire 16 e B_real [15:0] $end
+$var wire 16 f W_imag [15:0] $end
+$var wire 16 g W_real [15:0] $end
+$var reg 16 h B_W_imag [15:0] $end
+$var reg 16 i B_W_real [15:0] $end
+$var reg 16 j X_imag [15:0] $end
+$var reg 16 k X_real [15:0] $end
+$var reg 16 l Y_imag [15:0] $end
+$var reg 16 m Y_real [15:0] $end
+$var reg 32 n mul_i1 [31:0] $end
+$var reg 32 o mul_i2 [31:0] $end
+$var reg 32 p mul_r1 [31:0] $end
+$var reg 32 q mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_5 $end
+$var wire 16 r A_imag [15:0] $end
+$var wire 16 s A_real [15:0] $end
+$var wire 16 t B_imag [15:0] $end
+$var wire 16 u B_real [15:0] $end
+$var wire 16 v W_imag [15:0] $end
+$var wire 16 w W_real [15:0] $end
+$var reg 16 x B_W_imag [15:0] $end
+$var reg 16 y B_W_real [15:0] $end
+$var reg 16 z X_imag [15:0] $end
+$var reg 16 { X_real [15:0] $end
+$var reg 16 | Y_imag [15:0] $end
+$var reg 16 } Y_real [15:0] $end
+$var reg 32 ~ mul_i1 [31:0] $end
+$var reg 32 !" mul_i2 [31:0] $end
+$var reg 32 "" mul_r1 [31:0] $end
+$var reg 32 #" mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_6 $end
+$var wire 16 $" A_imag [15:0] $end
+$var wire 16 %" A_real [15:0] $end
+$var wire 16 &" B_imag [15:0] $end
+$var wire 16 '" B_real [15:0] $end
+$var wire 16 (" W_imag [15:0] $end
+$var wire 16 )" W_real [15:0] $end
+$var reg 16 *" B_W_imag [15:0] $end
+$var reg 16 +" B_W_real [15:0] $end
+$var reg 16 ," X_imag [15:0] $end
+$var reg 16 -" X_real [15:0] $end
+$var reg 16 ." Y_imag [15:0] $end
+$var reg 16 /" Y_real [15:0] $end
+$var reg 32 0" mul_i1 [31:0] $end
+$var reg 32 1" mul_i2 [31:0] $end
+$var reg 32 2" mul_r1 [31:0] $end
+$var reg 32 3" mul_r2 [31:0] $end
+$upscope $end
+$scope module b1_7 $end
+$var wire 16 4" A_imag [15:0] $end
+$var wire 16 5" A_real [15:0] $end
+$var wire 16 6" B_imag [15:0] $end
+$var wire 16 7" B_real [15:0] $end
+$var wire 16 8" W_imag [15:0] $end
+$var wire 16 9" W_real [15:0] $end
+$var reg 16 :" B_W_imag [15:0] $end
+$var reg 16 ;" B_W_real [15:0] $end
+$var reg 16 <" X_imag [15:0] $end
+$var reg 16 =" X_real [15:0] $end
+$var reg 16 >" Y_imag [15:0] $end
+$var reg 16 ?" Y_real [15:0] $end
+$var reg 32 @" mul_i1 [31:0] $end
+$var reg 32 A" mul_i2 [31:0] $end
+$var reg 32 B" mul_r1 [31:0] $end
+$var reg 32 C" mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_0 $end
+$var wire 16 D" A_imag [15:0] $end
+$var wire 16 E" A_real [15:0] $end
+$var wire 16 F" B_imag [15:0] $end
+$var wire 16 G" B_real [15:0] $end
+$var wire 16 H" W_imag [15:0] $end
+$var wire 16 I" W_real [15:0] $end
+$var reg 16 J" B_W_imag [15:0] $end
+$var reg 16 K" B_W_real [15:0] $end
+$var reg 16 L" X_imag [15:0] $end
+$var reg 16 M" X_real [15:0] $end
+$var reg 16 N" Y_imag [15:0] $end
+$var reg 16 O" Y_real [15:0] $end
+$var reg 32 P" mul_i1 [31:0] $end
+$var reg 32 Q" mul_i2 [31:0] $end
+$var reg 32 R" mul_r1 [31:0] $end
+$var reg 32 S" mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_1 $end
+$var wire 16 T" A_imag [15:0] $end
+$var wire 16 U" A_real [15:0] $end
+$var wire 16 V" B_imag [15:0] $end
+$var wire 16 W" B_real [15:0] $end
+$var wire 16 X" W_imag [15:0] $end
+$var wire 16 Y" W_real [15:0] $end
+$var reg 16 Z" B_W_imag [15:0] $end
+$var reg 16 [" B_W_real [15:0] $end
+$var reg 16 \" X_imag [15:0] $end
+$var reg 16 ]" X_real [15:0] $end
+$var reg 16 ^" Y_imag [15:0] $end
+$var reg 16 _" Y_real [15:0] $end
+$var reg 32 `" mul_i1 [31:0] $end
+$var reg 32 a" mul_i2 [31:0] $end
+$var reg 32 b" mul_r1 [31:0] $end
+$var reg 32 c" mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_2 $end
+$var wire 16 d" A_imag [15:0] $end
+$var wire 16 e" A_real [15:0] $end
+$var wire 16 f" B_imag [15:0] $end
+$var wire 16 g" B_real [15:0] $end
+$var wire 16 h" W_imag [15:0] $end
+$var wire 16 i" W_real [15:0] $end
+$var reg 16 j" B_W_imag [15:0] $end
+$var reg 16 k" B_W_real [15:0] $end
+$var reg 16 l" X_imag [15:0] $end
+$var reg 16 m" X_real [15:0] $end
+$var reg 16 n" Y_imag [15:0] $end
+$var reg 16 o" Y_real [15:0] $end
+$var reg 32 p" mul_i1 [31:0] $end
+$var reg 32 q" mul_i2 [31:0] $end
+$var reg 32 r" mul_r1 [31:0] $end
+$var reg 32 s" mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_3 $end
+$var wire 16 t" A_imag [15:0] $end
+$var wire 16 u" A_real [15:0] $end
+$var wire 16 v" B_imag [15:0] $end
+$var wire 16 w" B_real [15:0] $end
+$var wire 16 x" W_imag [15:0] $end
+$var wire 16 y" W_real [15:0] $end
+$var reg 16 z" B_W_imag [15:0] $end
+$var reg 16 {" B_W_real [15:0] $end
+$var reg 16 |" X_imag [15:0] $end
+$var reg 16 }" X_real [15:0] $end
+$var reg 16 ~" Y_imag [15:0] $end
+$var reg 16 !# Y_real [15:0] $end
+$var reg 32 "# mul_i1 [31:0] $end
+$var reg 32 ## mul_i2 [31:0] $end
+$var reg 32 $# mul_r1 [31:0] $end
+$var reg 32 %# mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_4 $end
+$var wire 16 &# A_imag [15:0] $end
+$var wire 16 '# A_real [15:0] $end
+$var wire 16 (# B_imag [15:0] $end
+$var wire 16 )# B_real [15:0] $end
+$var wire 16 *# W_imag [15:0] $end
+$var wire 16 +# W_real [15:0] $end
+$var reg 16 ,# B_W_imag [15:0] $end
+$var reg 16 -# B_W_real [15:0] $end
+$var reg 16 .# X_imag [15:0] $end
+$var reg 16 /# X_real [15:0] $end
+$var reg 16 0# Y_imag [15:0] $end
+$var reg 16 1# Y_real [15:0] $end
+$var reg 32 2# mul_i1 [31:0] $end
+$var reg 32 3# mul_i2 [31:0] $end
+$var reg 32 4# mul_r1 [31:0] $end
+$var reg 32 5# mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_5 $end
+$var wire 16 6# A_imag [15:0] $end
+$var wire 16 7# A_real [15:0] $end
+$var wire 16 8# B_imag [15:0] $end
+$var wire 16 9# B_real [15:0] $end
+$var wire 16 :# W_imag [15:0] $end
+$var wire 16 ;# W_real [15:0] $end
+$var reg 16 <# B_W_imag [15:0] $end
+$var reg 16 =# B_W_real [15:0] $end
+$var reg 16 ># X_imag [15:0] $end
+$var reg 16 ?# X_real [15:0] $end
+$var reg 16 @# Y_imag [15:0] $end
+$var reg 16 A# Y_real [15:0] $end
+$var reg 32 B# mul_i1 [31:0] $end
+$var reg 32 C# mul_i2 [31:0] $end
+$var reg 32 D# mul_r1 [31:0] $end
+$var reg 32 E# mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_6 $end
+$var wire 16 F# A_imag [15:0] $end
+$var wire 16 G# A_real [15:0] $end
+$var wire 16 H# B_imag [15:0] $end
+$var wire 16 I# B_real [15:0] $end
+$var wire 16 J# W_imag [15:0] $end
+$var wire 16 K# W_real [15:0] $end
+$var reg 16 L# B_W_imag [15:0] $end
+$var reg 16 M# B_W_real [15:0] $end
+$var reg 16 N# X_imag [15:0] $end
+$var reg 16 O# X_real [15:0] $end
+$var reg 16 P# Y_imag [15:0] $end
+$var reg 16 Q# Y_real [15:0] $end
+$var reg 32 R# mul_i1 [31:0] $end
+$var reg 32 S# mul_i2 [31:0] $end
+$var reg 32 T# mul_r1 [31:0] $end
+$var reg 32 U# mul_r2 [31:0] $end
+$upscope $end
+$scope module b2_7 $end
+$var wire 16 V# A_imag [15:0] $end
+$var wire 16 W# A_real [15:0] $end
+$var wire 16 X# B_imag [15:0] $end
+$var wire 16 Y# B_real [15:0] $end
+$var wire 16 Z# W_imag [15:0] $end
+$var wire 16 [# W_real [15:0] $end
+$var reg 16 \# B_W_imag [15:0] $end
+$var reg 16 ]# B_W_real [15:0] $end
+$var reg 16 ^# X_imag [15:0] $end
+$var reg 16 _# X_real [15:0] $end
+$var reg 16 `# Y_imag [15:0] $end
+$var reg 16 a# Y_real [15:0] $end
+$var reg 32 b# mul_i1 [31:0] $end
+$var reg 32 c# mul_i2 [31:0] $end
+$var reg 32 d# mul_r1 [31:0] $end
+$var reg 32 e# mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_0 $end
+$var wire 16 f# A_imag [15:0] $end
+$var wire 16 g# A_real [15:0] $end
+$var wire 16 h# B_imag [15:0] $end
+$var wire 16 i# B_real [15:0] $end
+$var wire 16 j# W_imag [15:0] $end
+$var wire 16 k# W_real [15:0] $end
+$var reg 16 l# B_W_imag [15:0] $end
+$var reg 16 m# B_W_real [15:0] $end
+$var reg 16 n# X_imag [15:0] $end
+$var reg 16 o# X_real [15:0] $end
+$var reg 16 p# Y_imag [15:0] $end
+$var reg 16 q# Y_real [15:0] $end
+$var reg 32 r# mul_i1 [31:0] $end
+$var reg 32 s# mul_i2 [31:0] $end
+$var reg 32 t# mul_r1 [31:0] $end
+$var reg 32 u# mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_1 $end
+$var wire 16 v# A_imag [15:0] $end
+$var wire 16 w# A_real [15:0] $end
+$var wire 16 x# B_imag [15:0] $end
+$var wire 16 y# B_real [15:0] $end
+$var wire 16 z# W_imag [15:0] $end
+$var wire 16 {# W_real [15:0] $end
+$var reg 16 |# B_W_imag [15:0] $end
+$var reg 16 }# B_W_real [15:0] $end
+$var reg 16 ~# X_imag [15:0] $end
+$var reg 16 !$ X_real [15:0] $end
+$var reg 16 "$ Y_imag [15:0] $end
+$var reg 16 #$ Y_real [15:0] $end
+$var reg 32 $$ mul_i1 [31:0] $end
+$var reg 32 %$ mul_i2 [31:0] $end
+$var reg 32 &$ mul_r1 [31:0] $end
+$var reg 32 '$ mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_2 $end
+$var wire 16 ($ A_imag [15:0] $end
+$var wire 16 )$ A_real [15:0] $end
+$var wire 16 *$ B_imag [15:0] $end
+$var wire 16 +$ B_real [15:0] $end
+$var wire 16 ,$ W_imag [15:0] $end
+$var wire 16 -$ W_real [15:0] $end
+$var reg 16 .$ B_W_imag [15:0] $end
+$var reg 16 /$ B_W_real [15:0] $end
+$var reg 16 0$ X_imag [15:0] $end
+$var reg 16 1$ X_real [15:0] $end
+$var reg 16 2$ Y_imag [15:0] $end
+$var reg 16 3$ Y_real [15:0] $end
+$var reg 32 4$ mul_i1 [31:0] $end
+$var reg 32 5$ mul_i2 [31:0] $end
+$var reg 32 6$ mul_r1 [31:0] $end
+$var reg 32 7$ mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_3 $end
+$var wire 16 8$ A_imag [15:0] $end
+$var wire 16 9$ A_real [15:0] $end
+$var wire 16 :$ B_imag [15:0] $end
+$var wire 16 ;$ B_real [15:0] $end
+$var wire 16 <$ W_imag [15:0] $end
+$var wire 16 =$ W_real [15:0] $end
+$var reg 16 >$ B_W_imag [15:0] $end
+$var reg 16 ?$ B_W_real [15:0] $end
+$var reg 16 @$ X_imag [15:0] $end
+$var reg 16 A$ X_real [15:0] $end
+$var reg 16 B$ Y_imag [15:0] $end
+$var reg 16 C$ Y_real [15:0] $end
+$var reg 32 D$ mul_i1 [31:0] $end
+$var reg 32 E$ mul_i2 [31:0] $end
+$var reg 32 F$ mul_r1 [31:0] $end
+$var reg 32 G$ mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_4 $end
+$var wire 16 H$ A_imag [15:0] $end
+$var wire 16 I$ A_real [15:0] $end
+$var wire 16 J$ B_imag [15:0] $end
+$var wire 16 K$ B_real [15:0] $end
+$var wire 16 L$ W_imag [15:0] $end
+$var wire 16 M$ W_real [15:0] $end
+$var reg 16 N$ B_W_imag [15:0] $end
+$var reg 16 O$ B_W_real [15:0] $end
+$var reg 16 P$ X_imag [15:0] $end
+$var reg 16 Q$ X_real [15:0] $end
+$var reg 16 R$ Y_imag [15:0] $end
+$var reg 16 S$ Y_real [15:0] $end
+$var reg 32 T$ mul_i1 [31:0] $end
+$var reg 32 U$ mul_i2 [31:0] $end
+$var reg 32 V$ mul_r1 [31:0] $end
+$var reg 32 W$ mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_5 $end
+$var wire 16 X$ A_imag [15:0] $end
+$var wire 16 Y$ A_real [15:0] $end
+$var wire 16 Z$ B_imag [15:0] $end
+$var wire 16 [$ B_real [15:0] $end
+$var wire 16 \$ W_imag [15:0] $end
+$var wire 16 ]$ W_real [15:0] $end
+$var reg 16 ^$ B_W_imag [15:0] $end
+$var reg 16 _$ B_W_real [15:0] $end
+$var reg 16 `$ X_imag [15:0] $end
+$var reg 16 a$ X_real [15:0] $end
+$var reg 16 b$ Y_imag [15:0] $end
+$var reg 16 c$ Y_real [15:0] $end
+$var reg 32 d$ mul_i1 [31:0] $end
+$var reg 32 e$ mul_i2 [31:0] $end
+$var reg 32 f$ mul_r1 [31:0] $end
+$var reg 32 g$ mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_6 $end
+$var wire 16 h$ A_imag [15:0] $end
+$var wire 16 i$ A_real [15:0] $end
+$var wire 16 j$ B_imag [15:0] $end
+$var wire 16 k$ B_real [15:0] $end
+$var wire 16 l$ W_imag [15:0] $end
+$var wire 16 m$ W_real [15:0] $end
+$var reg 16 n$ B_W_imag [15:0] $end
+$var reg 16 o$ B_W_real [15:0] $end
+$var reg 16 p$ X_imag [15:0] $end
+$var reg 16 q$ X_real [15:0] $end
+$var reg 16 r$ Y_imag [15:0] $end
+$var reg 16 s$ Y_real [15:0] $end
+$var reg 32 t$ mul_i1 [31:0] $end
+$var reg 32 u$ mul_i2 [31:0] $end
+$var reg 32 v$ mul_r1 [31:0] $end
+$var reg 32 w$ mul_r2 [31:0] $end
+$upscope $end
+$scope module b3_7 $end
+$var wire 16 x$ A_imag [15:0] $end
+$var wire 16 y$ A_real [15:0] $end
+$var wire 16 z$ B_imag [15:0] $end
+$var wire 16 {$ B_real [15:0] $end
+$var wire 16 |$ W_imag [15:0] $end
+$var wire 16 }$ W_real [15:0] $end
+$var reg 16 ~$ B_W_imag [15:0] $end
+$var reg 16 !% B_W_real [15:0] $end
+$var reg 16 "% X_imag [15:0] $end
+$var reg 16 #% X_real [15:0] $end
+$var reg 16 $% Y_imag [15:0] $end
+$var reg 16 %% Y_real [15:0] $end
+$var reg 32 &% mul_i1 [31:0] $end
+$var reg 32 '% mul_i2 [31:0] $end
+$var reg 32 (% mul_r1 [31:0] $end
+$var reg 32 )% mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_0 $end
+$var wire 16 *% A_imag [15:0] $end
+$var wire 16 +% A_real [15:0] $end
+$var wire 16 ,% B_imag [15:0] $end
+$var wire 16 -% B_real [15:0] $end
+$var wire 16 .% W_imag [15:0] $end
+$var wire 16 /% W_real [15:0] $end
+$var reg 16 0% B_W_imag [15:0] $end
+$var reg 16 1% B_W_real [15:0] $end
+$var reg 16 2% X_imag [15:0] $end
+$var reg 16 3% X_real [15:0] $end
+$var reg 16 4% Y_imag [15:0] $end
+$var reg 16 5% Y_real [15:0] $end
+$var reg 32 6% mul_i1 [31:0] $end
+$var reg 32 7% mul_i2 [31:0] $end
+$var reg 32 8% mul_r1 [31:0] $end
+$var reg 32 9% mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_1 $end
+$var wire 16 :% A_imag [15:0] $end
+$var wire 16 ;% A_real [15:0] $end
+$var wire 16 <% B_imag [15:0] $end
+$var wire 16 =% B_real [15:0] $end
+$var wire 16 >% W_imag [15:0] $end
+$var wire 16 ?% W_real [15:0] $end
+$var reg 16 @% B_W_imag [15:0] $end
+$var reg 16 A% B_W_real [15:0] $end
+$var reg 16 B% X_imag [15:0] $end
+$var reg 16 C% X_real [15:0] $end
+$var reg 16 D% Y_imag [15:0] $end
+$var reg 16 E% Y_real [15:0] $end
+$var reg 32 F% mul_i1 [31:0] $end
+$var reg 32 G% mul_i2 [31:0] $end
+$var reg 32 H% mul_r1 [31:0] $end
+$var reg 32 I% mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_2 $end
+$var wire 16 J% A_imag [15:0] $end
+$var wire 16 K% A_real [15:0] $end
+$var wire 16 L% B_imag [15:0] $end
+$var wire 16 M% B_real [15:0] $end
+$var wire 16 N% W_imag [15:0] $end
+$var wire 16 O% W_real [15:0] $end
+$var reg 16 P% B_W_imag [15:0] $end
+$var reg 16 Q% B_W_real [15:0] $end
+$var reg 16 R% X_imag [15:0] $end
+$var reg 16 S% X_real [15:0] $end
+$var reg 16 T% Y_imag [15:0] $end
+$var reg 16 U% Y_real [15:0] $end
+$var reg 32 V% mul_i1 [31:0] $end
+$var reg 32 W% mul_i2 [31:0] $end
+$var reg 32 X% mul_r1 [31:0] $end
+$var reg 32 Y% mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_3 $end
+$var wire 16 Z% A_imag [15:0] $end
+$var wire 16 [% A_real [15:0] $end
+$var wire 16 \% B_imag [15:0] $end
+$var wire 16 ]% B_real [15:0] $end
+$var wire 16 ^% W_imag [15:0] $end
+$var wire 16 _% W_real [15:0] $end
+$var reg 16 `% B_W_imag [15:0] $end
+$var reg 16 a% B_W_real [15:0] $end
+$var reg 16 b% X_imag [15:0] $end
+$var reg 16 c% X_real [15:0] $end
+$var reg 16 d% Y_imag [15:0] $end
+$var reg 16 e% Y_real [15:0] $end
+$var reg 32 f% mul_i1 [31:0] $end
+$var reg 32 g% mul_i2 [31:0] $end
+$var reg 32 h% mul_r1 [31:0] $end
+$var reg 32 i% mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_4 $end
+$var wire 16 j% A_imag [15:0] $end
+$var wire 16 k% A_real [15:0] $end
+$var wire 16 l% B_imag [15:0] $end
+$var wire 16 m% B_real [15:0] $end
+$var wire 16 n% W_imag [15:0] $end
+$var wire 16 o% W_real [15:0] $end
+$var reg 16 p% B_W_imag [15:0] $end
+$var reg 16 q% B_W_real [15:0] $end
+$var reg 16 r% X_imag [15:0] $end
+$var reg 16 s% X_real [15:0] $end
+$var reg 16 t% Y_imag [15:0] $end
+$var reg 16 u% Y_real [15:0] $end
+$var reg 32 v% mul_i1 [31:0] $end
+$var reg 32 w% mul_i2 [31:0] $end
+$var reg 32 x% mul_r1 [31:0] $end
+$var reg 32 y% mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_5 $end
+$var wire 16 z% A_imag [15:0] $end
+$var wire 16 {% A_real [15:0] $end
+$var wire 16 |% B_imag [15:0] $end
+$var wire 16 }% B_real [15:0] $end
+$var wire 16 ~% W_imag [15:0] $end
+$var wire 16 !& W_real [15:0] $end
+$var reg 16 "& B_W_imag [15:0] $end
+$var reg 16 #& B_W_real [15:0] $end
+$var reg 16 $& X_imag [15:0] $end
+$var reg 16 %& X_real [15:0] $end
+$var reg 16 && Y_imag [15:0] $end
+$var reg 16 '& Y_real [15:0] $end
+$var reg 32 (& mul_i1 [31:0] $end
+$var reg 32 )& mul_i2 [31:0] $end
+$var reg 32 *& mul_r1 [31:0] $end
+$var reg 32 +& mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_6 $end
+$var wire 16 ,& A_imag [15:0] $end
+$var wire 16 -& A_real [15:0] $end
+$var wire 16 .& B_imag [15:0] $end
+$var wire 16 /& B_real [15:0] $end
+$var wire 16 0& W_imag [15:0] $end
+$var wire 16 1& W_real [15:0] $end
+$var reg 16 2& B_W_imag [15:0] $end
+$var reg 16 3& B_W_real [15:0] $end
+$var reg 16 4& X_imag [15:0] $end
+$var reg 16 5& X_real [15:0] $end
+$var reg 16 6& Y_imag [15:0] $end
+$var reg 16 7& Y_real [15:0] $end
+$var reg 32 8& mul_i1 [31:0] $end
+$var reg 32 9& mul_i2 [31:0] $end
+$var reg 32 :& mul_r1 [31:0] $end
+$var reg 32 ;& mul_r2 [31:0] $end
+$upscope $end
+$scope module b4_7 $end
+$var wire 16 <& A_imag [15:0] $end
+$var wire 16 =& A_real [15:0] $end
+$var wire 16 >& B_imag [15:0] $end
+$var wire 16 ?& B_real [15:0] $end
+$var wire 16 @& W_imag [15:0] $end
+$var wire 16 A& W_real [15:0] $end
+$var reg 16 B& B_W_imag [15:0] $end
+$var reg 16 C& B_W_real [15:0] $end
+$var reg 16 D& X_imag [15:0] $end
+$var reg 16 E& X_real [15:0] $end
+$var reg 16 F& Y_imag [15:0] $end
+$var reg 16 G& Y_real [15:0] $end
+$var reg 32 H& mul_i1 [31:0] $end
+$var reg 32 I& mul_i2 [31:0] $end
+$var reg 32 J& mul_r1 [31:0] $end
+$var reg 32 K& mul_r2 [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 K&
+b0 J&
+b0 I&
+b0 H&
+b0 G&
+b0 F&
+b0 E&
+b0 D&
+b0 C&
+b0 B&
+b1111000100111000 A&
+b1111100111100001 @&
+b0 ?&
+b0 >&
+b0 =&
+b0 <&
+b0 ;&
+b0 :&
+b0 9&
+b0 8&
+b0 7&
+b0 6&
+b0 5&
+b0 4&
+b0 3&
+b0 2&
+b1111010010110000 1&
+b1111010010110000 0&
+b0 /&
+b0 .&
+b0 -&
+b0 ,&
+b0 +&
+b0 *&
+b0 )&
+b0 (&
+b0 '&
+b0 &&
+b0 %&
+b0 $&
+b0 #&
+b0 "&
+b1111100111100001 !&
+b1111000100111000 ~%
+b0 }%
+b0 |%
+b0 {%
+b0 z%
+b0 y%
+b0 x%
+b0 w%
+b0 v%
+b1000000000000000 u%
+b0 t%
+b1000000000000000 s%
+b0 r%
+b0 q%
+b0 p%
+b0 o%
+b1111000000000000 n%
+b0 m%
+b0 l%
+b1000000000000000 k%
+b0 j%
+b0 i%
+b0 h%
+b0 g%
+b0 f%
+b0 e%
+b0 d%
+b0 c%
+b0 b%
+b0 a%
+b0 `%
+b11000011111 _%
+b1111000100111000 ^%
+b0 ]%
+b0 \%
+b0 [%
+b0 Z%
+b0 Y%
+b0 X%
+b0 W%
+b0 V%
+b0 U%
+b0 T%
+b0 S%
+b0 R%
+b0 Q%
+b0 P%
+b101101010000 O%
+b1111010010110000 N%
+b0 M%
+b0 L%
+b0 K%
+b0 J%
+b0 I%
+b0 H%
+b0 G%
+b0 F%
+b0 E%
+b0 D%
+b0 C%
+b0 B%
+b0 A%
+b0 @%
+b111011001000 ?%
+b1111100111100001 >%
+b0 =%
+b0 <%
+b0 ;%
+b0 :%
+b0 9%
+b0 8%
+b0 7%
+b0 6%
+b0 5%
+b0 4%
+b0 3%
+b0 2%
+b0 1%
+b0 0%
+b1000000000000 /%
+b0 .%
+b0 -%
+b0 ,%
+b0 +%
+b0 *%
+b0 )%
+b0 (%
+b0 '%
+b0 &%
+b0 %%
+b0 $%
+b0 #%
+b0 "%
+b0 !%
+b0 ~$
+b1111010010110000 }$
+b1111010010110000 |$
+b0 {$
+b0 z$
+b0 y$
+b0 x$
+b0 w$
+b0 v$
+b0 u$
+b0 t$
+b0 s$
+b0 r$
+b0 q$
+b0 p$
+b0 o$
+b0 n$
+b0 m$
+b1111000000000000 l$
+b0 k$
+b0 j$
+b0 i$
+b0 h$
+b0 g$
+b0 f$
+b0 e$
+b0 d$
+b0 c$
+b0 b$
+b0 a$
+b0 `$
+b0 _$
+b0 ^$
+b101101010000 ]$
+b1111010010110000 \$
+b0 [$
+b0 Z$
+b0 Y$
+b0 X$
+b0 W$
+b0 V$
+b0 U$
+b0 T$
+b0 S$
+b0 R$
+b0 Q$
+b0 P$
+b0 O$
+b0 N$
+b1000000000000 M$
+b0 L$
+b0 K$
+b0 J$
+b0 I$
+b0 H$
+b0 G$
+b0 F$
+b0 E$
+b0 D$
+b0 C$
+b0 B$
+b0 A$
+b0 @$
+b0 ?$
+b0 >$
+b1111010010110000 =$
+b1111010010110000 <$
+b0 ;$
+b0 :$
+b0 9$
+b0 8$
+b0 7$
+b0 6$
+b0 5$
+b0 4$
+b0 3$
+b0 2$
+b0 1$
+b0 0$
+b0 /$
+b0 .$
+b0 -$
+b1111000000000000 ,$
+b0 +$
+b0 *$
+b0 )$
+b0 ($
+b0 '$
+b0 &$
+b0 %$
+b0 $$
+b0 #$
+b0 "$
+b0 !$
+b0 ~#
+b0 }#
+b0 |#
+b101101010000 {#
+b1111010010110000 z#
+b0 y#
+b0 x#
+b0 w#
+b0 v#
+b0 u#
+b11111100000000000000000000000000 t#
+b0 s#
+b0 r#
+b1000000000000000 q#
+b0 p#
+b0 o#
+b0 n#
+b1100000000000000 m#
+b0 l#
+b1000000000000 k#
+b0 j#
+b1100000000000000 i#
+b0 h#
+b100000000000000 g#
+b0 f#
+b0 e#
+b0 d#
+b0 c#
+b0 b#
+b0 a#
+b0 `#
+b0 _#
+b0 ^#
+b0 ]#
+b0 \#
+b0 [#
+b1111000000000000 Z#
+b0 Y#
+b0 X#
+b0 W#
+b0 V#
+b0 U#
+b0 T#
+b0 S#
+b0 R#
+b0 Q#
+b0 P#
+b0 O#
+b0 N#
+b0 M#
+b0 L#
+b1000000000000 K#
+b0 J#
+b0 I#
+b0 H#
+b0 G#
+b0 F#
+b0 E#
+b0 D#
+b0 C#
+b0 B#
+b0 A#
+b0 @#
+b0 ?#
+b0 >#
+b0 =#
+b0 <#
+b0 ;#
+b1111000000000000 :#
+b0 9#
+b0 8#
+b0 7#
+b0 6#
+b0 5#
+b0 4#
+b0 3#
+b0 2#
+b0 1#
+b0 0#
+b0 /#
+b0 .#
+b0 -#
+b0 ,#
+b1000000000000 +#
+b0 *#
+b0 )#
+b0 (#
+b0 '#
+b0 &#
+b0 %#
+b0 $#
+b0 ##
+b0 "#
+b0 !#
+b0 ~"
+b0 }"
+b0 |"
+b0 {"
+b0 z"
+b0 y"
+b1111000000000000 x"
+b0 w"
+b0 v"
+b0 u"
+b0 t"
+b0 s"
+b11111110000000000000000000000000 r"
+b0 q"
+b0 p"
+b0 o"
+b0 n"
+b1100000000000000 m"
+b0 l"
+b1110000000000000 k"
+b0 j"
+b1000000000000 i"
+b0 h"
+b1110000000000000 g"
+b0 f"
+b1110000000000000 e"
+b0 d"
+b0 c"
+b0 b"
+b0 a"
+b0 `"
+b0 _"
+b0 ^"
+b0 ]"
+b0 \"
+b0 ["
+b0 Z"
+b0 Y"
+b1111000000000000 X"
+b0 W"
+b0 V"
+b0 U"
+b0 T"
+b0 S"
+b10000000000000000000000000 R"
+b0 Q"
+b0 P"
+b0 O"
+b0 N"
+b100000000000000 M"
+b0 L"
+b10000000000000 K"
+b0 J"
+b1000000000000 I"
+b0 H"
+b10000000000000 G"
+b0 F"
+b10000000000000 E"
+b0 D"
+b0 C"
+b0 B"
+b0 A"
+b0 @"
+b0 ?"
+b0 >"
+b0 ="
+b0 <"
+b0 ;"
+b0 :"
+b1000000000000 9"
+b0 8"
+b0 7"
+b0 6"
+b0 5"
+b0 4"
+b0 3"
+b0 2"
+b0 1"
+b0 0"
+b0 /"
+b0 ."
+b0 -"
+b0 ,"
+b0 +"
+b0 *"
+b1000000000000 )"
+b0 ("
+b0 '"
+b0 &"
+b0 %"
+b0 $"
+b0 #"
+b0 ""
+b0 !"
+b0 ~
+b0 }
+b0 |
+b0 {
+b0 z
+b0 y
+b0 x
+b1000000000000 w
+b0 v
+b0 u
+b0 t
+b0 s
+b0 r
+b0 q
+b0 p
+b0 o
+b0 n
+b0 m
+b0 l
+b0 k
+b0 j
+b0 i
+b0 h
+b1000000000000 g
+b0 f
+b0 e
+b0 d
+b0 c
+b0 b
+b0 a
+b11111111000000000000000000000000 `
+b0 _
+b0 ^
+b0 ]
+b0 \
+b1110000000000000 [
+b0 Z
+b1111000000000000 Y
+b0 X
+b1000000000000 W
+b0 V
+b1111000000000000 U
+b0 T
+b1111000000000000 S
+b0 R
+b0 Q
+b11111111000000000000000000000000 P
+b0 O
+b0 N
+b0 M
+b0 L
+b1110000000000000 K
+b0 J
+b1111000000000000 I
+b0 H
+b1000000000000 G
+b0 F
+b1111000000000000 E
+b0 D
+b1111000000000000 C
+b0 B
+b0 A
+b1000000000000000000000000 @
+b0 ?
+b0 >
+b0 =
+b0 <
+b10000000000000 ;
+b0 :
+b1000000000000 9
+b0 8
+b1000000000000 7
+b0 6
+b1000000000000 5
+b0 4
+b1000000000000 3
+b0 2
+b0 1
+b1000000000000000000000000 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b10000000000000 +
+b0 *
+b1000000000000 )
+b0 (
+b1000000000000 '
+b0 &
+b1000000000000 %
+b0 $
+b1000000000000 #
+b0 "
+b10000 !
+$end
+#10
+b10000 !

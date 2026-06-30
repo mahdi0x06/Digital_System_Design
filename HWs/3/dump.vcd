@@ -1,0 +1,80 @@
+$date
+	Tue Jun 16 22:33:27 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 3 ! Q [2:0] $end
+$var reg 1 " Clk $end
+$var reg 1 # Sin $end
+$scope module SR $end
+$var wire 1 " Clk $end
+$var wire 1 # Sin $end
+$var wire 3 $ Q [2:0] $end
+$scope module df0 $end
+$var wire 1 " Clk $end
+$var wire 1 # In $end
+$var reg 1 % Out $end
+$upscope $end
+$scope module df1 $end
+$var wire 1 " Clk $end
+$var wire 1 & In $end
+$var reg 1 ' Out $end
+$upscope $end
+$scope module df2 $end
+$var wire 1 " Clk $end
+$var wire 1 ( In $end
+$var reg 1 ) Out $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x)
+x(
+x'
+x&
+x%
+bx $
+0#
+0"
+bx !
+$end
+#5
+1#
+#7
+1"
+#10
+1&
+b1xx !
+b1xx $
+1%
+0#
+#14
+0"
+#18
+1#
+#21
+1"
+#24
+1(
+b11x !
+b11x $
+1'
+#28
+0"
+#35
+1"
+#38
+b111 !
+b111 $
+1)
+#40

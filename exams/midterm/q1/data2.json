@@ -1,0 +1,9 @@
+{
+  "simulation_inputs": [
+    { "cycle": 1, "data_in": 5, "ld": 0, "rst": 1 },
+    { "cycle": 2, "data_in": 5, "ld": 1, "rst": 0 },
+    { "cycle": 3, "data_in": 5, "ld": 0, "rst": 0 },
+    { "cycle": 4, "data_in": 5, "ld": 0, "rst": 0 },
+    { "cycle": 5, "data_in": 5, "ld": 0, "rst": 0 }
+  ]
+}

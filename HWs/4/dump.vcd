@@ -1,0 +1,46 @@
+$date
+	Wed Jun 24 22:05:12 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb $end
+$var wire 8 ! O [7:0] $end
+$var reg 8 " I0 [7:0] $end
+$var reg 8 # I1 [7:0] $end
+$var reg 1 $ sel $end
+$scope module mux2 $end
+$var wire 8 % I0 [7:0] $end
+$var wire 8 & I1 [7:0] $end
+$var wire 1 $ sel $end
+$var reg 8 ' O [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1010 '
+b10100 &
+b1010 %
+0$
+b10100 #
+b1010 "
+b1010 !
+$end
+#10
+1$
+#20
+b10100 !
+b10100 '
+b1011 "
+b1011 %
+#30
+b1010 "
+b1010 %
+#40
