@@ -1,0 +1,925 @@
+$date
+	Sun Jul  5 15:25:31 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module q4_tb $end
+$var wire 1 ! valid $end
+$var wire 8 " crc_out [7:0] $end
+$var reg 1 # clk $end
+$var reg 1 $ data_in $end
+$var reg 16 % msg_length [15:0] $end
+$var reg 1 & rst_n $end
+$var reg 1 ' start $end
+$var reg 8 ( test_msg_1 [7:0] $end
+$var reg 16 ) test_msg_2 [15:0] $end
+$var integer 32 * i [31:0] $end
+$var integer 32 + valid_high_cycles [31:0] $end
+$scope function calc_expected_crc $end
+$var reg 8 , crc [7:0] $end
+$var reg 1 - fb $end
+$var reg 16 . msg [15:0] $end
+$var integer 32 / k [31:0] $end
+$var integer 32 0 len [31:0] $end
+$upscope $end
+$scope module uut $end
+$var wire 1 # clk $end
+$var wire 1 $ data_in $end
+$var wire 16 1 msg_length [15:0] $end
+$var wire 1 & rst_n $end
+$var wire 1 ' start $end
+$var wire 1 ! valid $end
+$var wire 1 2 sync_clr $end
+$var wire 1 3 en_shift $end
+$var wire 8 4 crc_out [7:0] $end
+$scope module ctrl $end
+$var wire 1 # clk $end
+$var wire 16 5 msg_length [15:0] $end
+$var wire 1 & rst_n $end
+$var wire 1 ' start $end
+$var parameter 2 6 CLEAR $end
+$var parameter 2 7 DONE $end
+$var parameter 2 8 IDLE $end
+$var parameter 2 9 SHIFT $end
+$var reg 16 : bit_count [15:0] $end
+$var reg 1 3 en_shift $end
+$var reg 2 ; next_state [1:0] $end
+$var reg 2 < state [1:0] $end
+$var reg 1 2 sync_clr $end
+$var reg 1 ! valid $end
+$upscope $end
+$scope module dp $end
+$var wire 1 # clk $end
+$var wire 1 $ data_in $end
+$var wire 1 3 en_shift $end
+$var wire 1 = feedback $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var wire 8 > next_crc [7:0] $end
+$var wire 8 ? crc_value [7:0] $end
+$scope module dff0 $end
+$var wire 1 # clk $end
+$var wire 1 @ d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 A q $end
+$upscope $end
+$scope module dff1 $end
+$var wire 1 # clk $end
+$var wire 1 B d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 C q $end
+$upscope $end
+$scope module dff2 $end
+$var wire 1 # clk $end
+$var wire 1 D d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 E q $end
+$upscope $end
+$scope module dff3 $end
+$var wire 1 # clk $end
+$var wire 1 F d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 G q $end
+$upscope $end
+$scope module dff4 $end
+$var wire 1 # clk $end
+$var wire 1 H d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 I q $end
+$upscope $end
+$scope module dff5 $end
+$var wire 1 # clk $end
+$var wire 1 J d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 K q $end
+$upscope $end
+$scope module dff6 $end
+$var wire 1 # clk $end
+$var wire 1 L d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 M q $end
+$upscope $end
+$scope module dff7 $end
+$var wire 1 # clk $end
+$var wire 1 N d $end
+$var wire 1 3 en $end
+$var wire 1 & rst_n $end
+$var wire 1 2 sync_clr $end
+$var reg 1 O q $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10 9
+b0 8
+b11 7
+b1 6
+$end
+#0
+$dumpvars
+xO
+xN
+xM
+xL
+xK
+xJ
+xI
+xH
+xG
+xF
+xE
+xD
+xC
+xB
+xA
+x@
+bx ?
+bx >
+x=
+bx <
+b0 ;
+bx :
+b0 5
+bx 4
+03
+02
+b0 1
+bx 0
+bx /
+bx .
+x-
+bx ,
+b0 +
+bx *
+b1010101111001101 )
+b10100101 (
+0'
+1&
+b0 %
+0$
+0#
+bx "
+0!
+$end
+#2000
+0B
+0D
+0@
+0F
+0H
+0J
+0L
+0N
+b0 >
+0=
+b0 "
+b0 4
+b0 ?
+0A
+0C
+0E
+0G
+0I
+0K
+0M
+0O
+b0 :
+b0 <
+0&
+#4000
+1#
+#8000
+0#
+#12000
+1#
+#14000
+1&
+#16000
+b1 ;
+1'
+b1000 %
+b1000 1
+b1000 5
+0#
+#20000
+b10 ;
+12
+b1 <
+1#
+#24000
+b10 ;
+12
+0'
+0#
+#28000
+13
+02
+b10 <
+1#
+#32000
+1B
+1D
+1@
+b111 >
+1=
+1$
+b111 *
+0#
+#36000
+0B
+0D
+1F
+b1001 >
+b111 "
+b111 4
+b111 ?
+13
+b1 :
+1E
+1C
+1A
+1#
+#40000
+1B
+1D
+0@
+b1110 >
+0=
+0$
+b110 *
+0#
+#44000
+0B
+1H
+b11100 >
+b1110 "
+b1110 4
+b1110 ?
+13
+0A
+1G
+b10 :
+1#
+#48000
+1B
+0D
+1@
+b11011 >
+1=
+1$
+b101 *
+0#
+#52000
+0B
+0F
+1J
+b110001 >
+b11011 "
+b11011 4
+b11011 ?
+13
+b11 :
+1I
+0E
+1A
+1#
+#56000
+1B
+1D
+0@
+b110110 >
+13
+0=
+1'
+0$
+b100 *
+0#
+#60000
+0B
+1F
+0H
+1L
+b1101100 >
+b110110 "
+b110110 4
+b110110 ?
+13
+0A
+1E
+0G
+1K
+b100 :
+1#
+#64000
+13
+0'
+b11 *
+0#
+#68000
+0D
+1H
+0J
+1N
+b11011000 >
+b1101100 "
+b1101100 4
+b1101100 ?
+13
+b101 :
+1M
+0I
+1G
+0C
+1#
+#72000
+1B
+1D
+1@
+b11011111 >
+1=
+1$
+b10 *
+0#
+#76000
+0@
+1J
+0L
+b10111110 >
+0=
+b11011111 "
+b11011111 4
+b11011111 ?
+13
+1A
+1C
+1I
+0K
+1O
+b110 :
+1#
+#80000
+0B
+0D
+1@
+b10111001 >
+1=
+0$
+b1 *
+0#
+#84000
+1D
+0F
+1L
+0N
+b1110101 >
+b10111001 "
+b10111001 4
+b10111001 ?
+b11 ;
+13
+b111 :
+0M
+1K
+0E
+0C
+1#
+#88000
+1B
+0D
+0@
+b1110010 >
+0=
+1$
+b0 *
+0#
+#92000
+1@
+0H
+1N
+b11100011 >
+1=
+b1110010 "
+b1110010 4
+b1110010 ?
+b0 ;
+1!
+03
+0A
+1C
+0G
+1M
+0O
+b1000 :
+b11 <
+1#
+#96000
+0-
+b11111111111111111111111111111111 /
+b1110010 ,
+b10100101 .
+b1000 0
+b11111111111111111111111111111111 *
+0#
+#100000
+0!
+b0 <
+b1 +
+1#
+#104000
+b1 ;
+1'
+b10000 %
+b10000 1
+b10000 5
+b0 +
+0#
+#108000
+b10 ;
+12
+b1 <
+1#
+#112000
+b10 ;
+12
+0'
+0#
+#116000
+1D
+0J
+0L
+0N
+b111 >
+b0 "
+b0 4
+b0 ?
+13
+02
+b0 :
+b10 <
+0M
+0K
+0I
+0C
+1#
+#120000
+b1111 *
+0#
+#124000
+0B
+0D
+1F
+b1001 >
+b111 "
+b111 4
+b111 ?
+13
+1A
+1C
+1E
+b1 :
+1#
+#128000
+1B
+1D
+0@
+b1110 >
+0=
+0$
+b1110 *
+0#
+#132000
+0B
+1H
+b11100 >
+b1110 "
+b1110 4
+b1110 ?
+13
+b10 :
+1G
+0A
+1#
+#136000
+1B
+0D
+1@
+b11011 >
+1=
+1$
+b1101 *
+0#
+#140000
+0B
+0F
+1J
+b110001 >
+b11011 "
+b11011 4
+b11011 ?
+13
+1A
+0E
+1I
+b11 :
+1#
+#144000
+1B
+1D
+0@
+b110110 >
+0=
+0$
+b1100 *
+0#
+#148000
+0B
+1F
+0H
+1L
+b1101100 >
+b110110 "
+b110110 4
+b110110 ?
+13
+b100 :
+1K
+0G
+1E
+0A
+1#
+#152000
+1B
+0D
+1@
+b1101011 >
+1=
+1$
+b1011 *
+0#
+#156000
+0B
+0F
+1H
+0J
+1N
+b11010001 >
+b1101011 "
+b1101011 4
+b1101011 ?
+13
+1A
+0E
+1G
+0I
+1M
+b101 :
+1#
+#160000
+1B
+1D
+0@
+b11010110 >
+0=
+0$
+b1010 *
+0#
+#164000
+0D
+1@
+1F
+0H
+1J
+0L
+b10101011 >
+1=
+b11010110 "
+b11010110 4
+b11010110 ?
+13
+b110 :
+1O
+0K
+1I
+0G
+1E
+0A
+1#
+#168000
+0B
+1D
+0@
+b10101100 >
+0=
+1$
+b1001 *
+0#
+#172000
+0D
+1H
+0J
+1L
+0N
+b1011000 >
+b10101100 "
+b10101100 4
+b10101100 ?
+13
+0C
+1G
+0I
+1K
+0M
+b111 :
+1#
+#176000
+b1000 *
+0#
+#180000
+1B
+1D
+1@
+0F
+1J
+0L
+1N
+b10110111 >
+1=
+b1011000 "
+b1011000 4
+b1011000 ?
+13
+b1000 :
+0O
+1M
+0K
+1I
+0E
+1#
+#184000
+b111 *
+0#
+#188000
+0@
+1F
+0H
+1L
+0N
+b1101110 >
+0=
+b10110111 "
+b10110111 4
+b10110111 ?
+13
+1A
+1C
+1E
+0G
+1K
+0M
+1O
+b1001 :
+1#
+#192000
+b110 *
+0#
+#196000
+0D
+1@
+1H
+0J
+1N
+b11011011 >
+1=
+b1101110 "
+b1101110 4
+b1101110 ?
+13
+b1010 :
+0O
+1M
+0I
+1G
+0A
+1#
+#200000
+0B
+1D
+0@
+b11011100 >
+0=
+0$
+b101 *
+0#
+#204000
+1B
+1@
+1J
+0L
+b10111111 >
+1=
+b11011100 "
+b11011100 4
+b11011100 ?
+13
+0C
+1I
+0K
+1O
+b1011 :
+1#
+#208000
+b100 *
+0#
+#212000
+0B
+0D
+1L
+0N
+b1111001 >
+b10111111 "
+b10111111 4
+b10111111 ?
+13
+b1100 :
+0M
+1K
+1C
+1A
+1#
+#216000
+1B
+1D
+0@
+b1111110 >
+0=
+1$
+b11 *
+0#
+#220000
+0D
+1@
+1N
+b11111011 >
+1=
+b1111110 "
+b1111110 4
+b1111110 ?
+13
+0A
+1M
+0O
+b1101 :
+1#
+#224000
+b10 *
+0#
+#228000
+1D
+0@
+0F
+b11110110 >
+0=
+b11111011 "
+b11111011 4
+b11111011 ?
+13
+b1110 :
+1O
+0E
+1A
+1#
+#232000
+0B
+0D
+1@
+b11110001 >
+1=
+0$
+b1 *
+0#
+#236000
+1D
+0H
+b11100101 >
+b11110001 "
+b11110001 4
+b11110001 ?
+b11 ;
+13
+0C
+0G
+b1111 :
+1#
+#240000
+1B
+0D
+0@
+b11100010 >
+0=
+1$
+b0 *
+0#
+#244000
+0B
+1D
+0J
+b11000100 >
+b11100010 "
+b11100010 4
+b11100010 ?
+b0 ;
+1!
+03
+b10000 :
+b11 <
+0I
+1C
+0A
+1#
+#248000
+0-
+b11111111111111111111111111111111 /
+b11100010 ,
+b1010101111001101 .
+b10000 0
+b11111111111111111111111111111111 *
+0#
+#252000
+0!
+b0 <
+b1 +
+1#
+#256000
+b1 ;
+1'
+b0 %
+b0 1
+b0 5
+b0 +
+0#
+#260000
+b11 ;
+12
+b1 <
+1#
+#264000
+b11 ;
+12
+0'
+0#
+#268000
+1B
+1@
+0L
+0N
+b111 >
+1=
+b0 "
+b0 4
+b0 ?
+b0 ;
+1!
+02
+0C
+0K
+0M
+0O
+b0 :
+b11 <
+1#
+#272000
+0#
+#276000
+0!
+b0 <
+b1 +
+1#
+#280000
+0#
+#284000
+1#
+#288000
+0#
+#292000
+1#
