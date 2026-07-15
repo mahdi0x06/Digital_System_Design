@@ -1,0 +1,14 @@
+7
+i12 i17 i0 i0 0f00
+i5 i13 i26 i0 ff3f
+i7 i12 i23 i0 f030
+i9 i26 c3 i0 ccc0
+i5 i6 i26 c4 a0a8
+i15 i26 i0 i0 ff0f
+i9 i15 i16 i0 ffcf
+c1
+c2
+c5
+c6
+c7
+i10

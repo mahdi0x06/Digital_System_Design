@@ -1,0 +1,125 @@
+102
+i3 i5 i0 i0 000f
+i2 c1 i0 i0 f000
+i4 i5 i0 i0 ff0f
+c1 c3 i0 i0 000f
+c2 c4 i0 i0 f000
+i1 i5 i0 i0 f000
+i1 c3 i0 i0 f000
+i2 c1 c7 i0 0303
+i4 c6 c8 i0 0000
+i2 i5 i0 i0 000f
+c5 c6 c9 c10 5040
+i1 i2 i3 i5 0000
+i5 i6 i0 i0 00f0
+c1 c3 c13 i0 0003
+i2 i5 c4 i0 3303
+i2 i4 i5 i6 bbbb
+c4 c7 i0 i0 000f
+i3 i5 c17 i0 0300
+c14 c15 c16 c18 e000
+i4 c1 c13 i0 c0cc
+i1 c2 i0 i0 f000
+i3 i5 c21 i0 0000
+i4 c6 c22 i0 cccc
+i2 c1 c7 c23 aa8a
+c15 c18 c20 c24 5555
+c11 c12 c19 c25 0040
+i2 i3 i5 i0 f030
+i2 c1 c3 i0 0000
+c15 c20 c28 i0 0300
+i6 c10 c23 i0 0300
+i5 i6 i0 i0 0f00
+i2 i3 i4 i5 0000
+i4 i5 i0 i0 f000
+c1 c17 c33 i0 0ccc
+c1 c17 c30 i0 3000
+i2 i5 c7 c35 0011
+c3 c13 i0 i0 000f
+i3 c37 i0 i0 000f
+c18 c27 i0 i0 000f
+c1 c37 c39 i0 0300
+c32 c36 c38 c40 0f0e
+c31 c32 c34 c41 5545
+c21 c29 c30 c42 0100
+i2 i3 i5 c43 aaee
+i2 c7 c15 i0 cc0c
+c13 c32 c45 i0 000c
+c1 c37 c46 i0 0300
+i5 c4 c7 i0 00fc
+i3 i4 i5 i6 0008
+i2 c7 c48 c49 00b0
+i3 i4 i5 i0 00c0
+c13 c51 i0 i0 000f
+c6 c33 i0 i0 000f
+i3 i4 i5 i6 3303
+c14 c52 c53 c54 444f
+i2 i3 i5 i0 0000
+c10 c56 c37 i0 00c0
+c22 c57 i0 i0 000f
+i2 i4 i5 i0 fcfc
+c56 c14 c37 i0 0c00
+i5 i6 c60 i0 3300
+i2 i3 i5 i0 0000
+i4 c59 c61 c62 0e0e
+c4 c34 c58 c63 0002
+i6 c7 c33 c64 00a2
+i2 i3 i4 c40 a8aa
+c8 c15 c66 i0 cfff
+c8 c15 c20 c38 0088
+c5 c14 c53 c68 0222
+c37 c57 i0 i0 000f
+i3 i4 i5 c70 2222
+i4 c1 c17 c71 8088
+c48 c69 c72 i0 fcff
+i2 i4 c1 c24 aa2a
+i2 c1 c7 i0 c000
+i2 i4 i5 c75 0000
+c2 c4 c7 c51 a8a8
+c36 c70 i0 i0 f000
+i2 i3 c77 c78 1555
+c56 c15 c76 c79 a888
+i2 i4 i5 c9 aa22
+c56 c33 c81 i0 0000
+c16 c31 c39 c82 80aa
+c80 c83 i0 i0 0fff
+c21 c56 i0 i0 0f00
+c58 c62 i0 i0 000f
+i2 c85 c52 c86 00a2
+i1 i3 i5 c87 0000
+i2 c1 c3 i0 ffff
+i5 c38 c88 c89 3b33
+i2 i5 c20 c45 0010
+i3 c91 i0 i0 f000
+i4 c21 c13 c62 8080
+i2 i3 c4 c7 4044
+c61 c94 i0 i0 000f
+i2 i3 i5 i6 0000
+i3 i5 c86 c96 8888
+c59 c97 i0 i0 ff0f
+i2 i3 i5 c81 c000
+i3 c35 c82 c99 ffef
+i3 c35 c51 c71 f7f5
+c2 c7 c10 c51 feff
+c26
+c27
+c44
+c47
+c50
+c55
+c65
+c59
+c67
+c3
+c73
+c74
+c84
+c90
+c92
+c93
+c89
+c95
+c98
+c100
+c101
+c102

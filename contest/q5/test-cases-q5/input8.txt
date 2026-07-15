@@ -1,0 +1,112 @@
+12 97 2
+28 81
+24 79
+32 86
+96 92
+98 84
+87 17
+80 12
+80 82
+5 39
+100 56
+4 74
+46 93
+i2 i1 i4 i5
+i11 i6 i2 i3
+i2 i12 i8 c2
+i11 i8 i5 i8
+c3 i9 i10 i3
+c2 i2 i4 i7
+i12 c5 i11 i2
+i12 i0 i8 c5
+i3 c2 i11 i8
+c6 i12 c8 i11
+i3 c9 i7 c3
+i0 c7 c5 i10
+c7 i7 c8 i2
+c8 c2 c10 i9
+c8 c1 i3 i4
+i1 i1 i9 c3
+i3 i3 i7 c16
+c5 i4 i12 c2
+i11 c9 c18 c11
+c14 i9 c14 i6
+c19 c14 c5 i2
+c11 c1 c16 c16
+c3 c11 i6 c11
+c22 c10 i3 c13
+c5 i12 i7 c17
+i5 c1 i1 i3
+c9 c3 i8 c24
+c1 i4 c23 c1
+c25 c1 c2 c9
+i9 c26 i0 c5
+i9 i8 c22 c4
+i11 i7 c30 i1
+i8 i0 c10 c3
+c25 c8 i1 i11
+c4 i3 i8 c14
+c21 i7 c35 i4
+c18 c16 c11 c20
+c25 i6 c16 c20
+c2 c27 i2 c34
+c38 c30 c21 c7
+c17 c29 i1 i3
+c18 c13 c15 c31
+i6 c19 c33 c16
+i4 i5 c8 c26
+i9 i4 i8 c5
+c27 c28 c25 c23
+c33 c8 c12 c26
+c21 c6 c17 c20
+c26 c15 i6 c38
+c32 i7 c42 c29
+c29 c44 c37 c23
+c15 c43 c45 c17
+c40 c31 c46 c39
+c41 i12 c28 c42
+c28 c20 c35 c7
+c48 i8 i11 i10
+i11 c43 i12 c35
+c4 i7 c30 c3
+c40 c33 c42 i6
+c24 c27 c33 c1
+c52 c15 c7 c49
+c16 c1 c32 c59
+c35 c2 c23 c61
+c16 c42 c59 c59
+i3 c22 i3 c11
+c22 c27 c31 c32
+i0 c11 c6 c60
+c39 i8 c6 i3
+i11 c55 c15 c36
+c41 c46 c31 c8
+c35 c27 c29 c60
+c64 i10 i6 c7
+c8 c67 i6 i10
+c22 c44 c72 c42
+c50 c65 c44 c41
+c22 c15 c53 c2
+c32 c43 c2 c24
+c74 c74 c63 c50
+c55 c73 c27 i5
+c16 c38 c64 i7
+i0 c14 c26 c15
+c5 c20 c25 c29
+c3 i0 c51 c43
+c10 c4 c36 c56
+c78 c17 c52 c59
+c73 c33 i9 c38
+c82 i5 c43 i2
+c46 i9 c28 c61
+c42 c61 c39 c78
+c69 c41 c25 c2
+c39 i2 c29 c9
+c90 c67 c46 c76
+c34 i11 c43 c1
+c19 c43 c63 c39
+c55 i10 c38 c27
+c83 c31 c16 c30
+c87 c9 i9 c53
+81 14 c55
+65 24 c87

@@ -1,0 +1,30 @@
+8 20 1
+17 56
+28 15
+48 29
+36 39
+42 24
+21 1
+31 54
+20 11
+i7 i3 i5 i4
+i5 i4 c1 i4
+i8 i0 i8 i3
+i1 i3 c3 i6
+i7 i8 c4 i3
+c3 i7 c2 c3
+i7 i7 c4 i0
+i2 c1 i7 c4
+i7 c1 c3 c7
+c9 c8 c3 c5
+c9 c2 c3 c6
+i8 c1 i8 i7
+i3 i6 c2 i3
+c9 i5 i6 i6
+c7 i8 c10 c8
+c11 c1 i3 i6
+c1 i7 c3 i5
+c1 i0 c14 c9
+i4 i8 i1 i1
+c9 c1 c14 i4
+40 55 c16

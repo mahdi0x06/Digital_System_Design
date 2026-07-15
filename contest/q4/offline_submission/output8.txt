@@ -1,0 +1,15 @@
+7
+i1 i4 i0 i0 00ff
+i4 i0 i0 i0 0000
+i1 i2 i4 i0 f000
+i3 i4 i0 i0 f0f0
+i2 i3 i4 i0 f000
+i4 i0 i0 i0 0000
+i4 i0 i0 i0 00ff
+c1
+c2
+c3
+c4
+c5
+c6
+c7

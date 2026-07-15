@@ -6,7 +6,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$SCRIPT_DIR"
 
 INPUT_DIR="./test_cases_q2"
-OUTPUT_DIR="./offline_submission_2/"
+OUTPUT_DIR="./offline_submission/"
 OPTIMIZER="./optimizer.py"
 
 mkdir -p "$OUTPUT_DIR"
@@ -24,7 +24,7 @@ for i in $(seq 1 50); do
 
     echo "Optimizing input${i}.txt..."
     start_ns=$(date +%s%N)
-    python3 "$OPTIMIZER" < "$input_file" > "$output_file"
+    python3 "$OPTIMIZER" "$input_file" "$output_file"
     end_ns=$(date +%s%N)
 
     elapsed_ms=$(((end_ns - start_ns) / 1000000))

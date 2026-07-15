@@ -4,7 +4,7 @@ set -euo pipefail
 
 INPUT_DIR="./test_cases_q1"
 OUTPUT_DIR="./offline_submission/"
-OPTIMIZER="optimizer6.py"
+OPTIMIZER="optimizer.py"
 
 mkdir -p "$OUTPUT_DIR"
 

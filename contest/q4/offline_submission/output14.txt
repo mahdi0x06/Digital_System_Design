@@ -1,0 +1,35 @@
+17
+i1 i2 i3 i0 ffff
+i1 i2 i0 i0 ff00
+i1 i2 i0 i0 ff00
+i1 i2 i0 i0 ffff
+i1 i2 i0 i0 ffff
+i1 i2 i3 i0 f0f3
+i1 i2 i3 i0 ff00
+i1 i2 i0 i0 ff00
+i1 i2 i0 i0 0f0f
+i1 i2 i0 i0 fff0
+i1 i2 i0 i0 0000
+i1 i2 i0 i0 ffff
+i1 i2 i0 i0 ffff
+i1 i2 i0 i0 0000
+i2 i0 i0 i0 ff00
+i1 i2 i3 i0 ffcc
+i1 i2 i0 i0 ffff
+c1
+c2
+c3
+c4
+c5
+c6
+c7
+c8
+c9
+c10
+c11
+c12
+c13
+c14
+c15
+c16
+c17

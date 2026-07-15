@@ -1,0 +1,140 @@
+120
+i1 i4 i0 i0 000f
+i5 c1 i0 i0 f000
+i2 c2 i0 i0 f000
+i3 i5 i6 c3 ffff
+i3 i6 c1 i0 0000
+i2 c5 i0 i0 000f
+i3 i6 c2 c6 0000
+i1 i3 i6 c2 a0a0
+i3 i6 c2 i0 00cc
+i6 c3 i0 i0 000f
+i3 i6 c1 i0 0000
+c10 c11 i0 i0 f000
+i3 i6 c12 i0 3033
+i3 i6 i0 i0 0000
+i3 i6 i0 i0 0f0f
+i1 c2 c14 i0 3000
+c2 c15 c16 i0 000c
+i1 c10 c14 i0 c0f0
+c17 c18 i0 i0 0000
+i1 i4 c14 c19 8aaa
+c9 c13 c20 i0 0c00
+i2 i3 i6 c2 0000
+i3 i6 c2 i0 0000
+i2 i4 i0 i0 0f00
+c5 c24 i0 i0 0f00
+i5 i6 c23 c25 31f5
+c16 c9 c18 i0 0c00
+i3 i6 c26 c27 1111
+i3 i6 c16 i0 cccc
+c10 c29 i0 i0 00f0
+c17 c18 c30 i0 c0cc
+c10 c22 c28 c31 0501
+i2 c16 i0 i0 00f0
+i3 i6 c24 c33 5555
+c32 c34 i0 i0 000f
+c7 c8 c21 c35 dd5d
+i3 i6 c16 i0 0000
+i2 i3 i6 i0 ff00
+c11 c37 c38 i0 f030
+i6 c12 i0 i0 0000
+c25 c33 c40 i0 3033
+i2 c14 c13 c41 0200
+i3 i6 i0 i0 0000
+c11 c24 i0 i0 f000
+i6 c23 c29 i0 000c
+c19 c43 c44 c45 1050
+i3 i6 c42 c46 ffff
+i3 c2 i0 i0 000f
+c48 c29 i0 i0 000f
+i3 i6 c24 i0 0000
+i1 c3 c43 i0 0300
+c13 c44 c50 c51 3031
+i2 i3 i6 c12 0000
+i4 c3 c38 i0 0030
+c9 c33 c54 i0 3000
+c5 c17 c55 i0 000c
+c48 c53 c56 i0 c0cc
+i5 c38 c52 c57 1110
+c14 c49 c58 i0 000c
+i3 i6 i0 i0 0000
+c60 c48 c33 c50 0001
+i3 i6 c25 c61 ffff
+c11 c37 i0 i0 00f0
+i3 i6 i0 i0 0000
+i2 c64 c17 c30 0ddd
+i3 i6 c12 c65 0000
+i3 i6 c63 c66 0000
+c15 c16 c40 i0 c000
+i3 i6 c2 c68 0000
+i3 i6 c1 i0 0000
+c64 c13 c70 i0 3303
+i5 c10 c37 c71 2333
+i5 c38 c70 c72 1110
+c69 c73 i0 i0 0f00
+i3 i6 c16 i0 0000
+c9 c13 i0 i0 0f00
+i5 i6 c3 c76 0011
+i2 i3 i6 i0 00ff
+c25 c29 c33 i0 30f0
+c17 c30 c79 i0 0c00
+c6 c52 c78 c80 1300
+i6 c12 c30 c81 8888
+c60 c33 c77 c82 aa8a
+i6 c20 c75 c83 3333
+c16 c51 i0 i0 0f00
+i3 i6 c25 i0 0c0c
+i3 i5 i6 c1 0000
+i2 c85 c86 c87 88a8
+i3 i6 c7 c16 cccc
+c72 c89 i0 i0 f000
+c45 c85 i0 i0 f000
+i3 i6 c2 c91 5511
+c40 c90 c92 i0 f3f0
+i6 c3 c25 i0 00c0
+c15 c16 c9 c18 7555
+i2 i4 i6 c95 aaaa
+c3 c15 c16 i0 cf00
+c7 c8 c25 i0 00c0
+c14 c30 c49 i0 0ccc
+c30 c51 c52 i0 3330
+i2 c64 c100 i0 3000
+i3 i6 c1 c3 0000
+c49 c102 i0 i0 00f0
+i6 c6 c78 i0 0000
+c19 c97 c103 c104 1000
+c3 c99 c101 c105 80c0
+i2 c97 c98 c106 5555
+i3 i5 i6 c25 f0f0
+i3 i6 c63 c108 0000
+i3 i6 c1 c24 aaaa
+c48 c38 c40 c110 aa80
+c109 c111 i0 i0 0fff
+i5 c12 i0 i0 0f00
+i4 i5 c38 i0 f3c0
+i6 c19 c114 i0 0000
+c64 c24 c115 i0 ccfc
+i4 i6 c23 c38 ffae
+i3 i5 i6 c68 0000
+i6 c52 c76 c90 1515
+c118 c119 i0 i0 ff0f
+c4
+c36
+c39
+c47
+c59
+c62
+c67
+c74
+c84
+c88
+c93
+c94
+c96
+c107
+c112
+c113
+c116
+c117
+c120

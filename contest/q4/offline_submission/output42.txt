@@ -1,0 +1,97 @@
+48
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 fffd
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 ffdf
+i1 i2 i3 i4 cfdd
+i1 i2 i3 i4 f111
+i1 i2 i3 i4 ebff
+i1 i2 i3 i4 00aa
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 eeff
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 edef
+i1 i2 i3 i4 0088
+i1 i2 i3 i4 dddd
+i1 i2 i3 i4 5f5a
+i1 i2 i3 i4 3d35
+i1 i2 i3 i4 7ff7
+i1 i2 i3 i4 31f5
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 0001
+i1 i2 i3 i4 0010
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 3b0a
+i1 i2 i3 i4 ddff
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 feff
+i1 i2 i3 i4 ddff
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 80aa
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 88aa
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 c0f0
+i1 i2 i3 i4 5ffa
+i1 i2 i3 i4 0000
+i3 i0 i0 i0 ffff
+i1 i2 i3 i4 0000
+i1 i2 i3 i4 ffff
+i1 i2 i3 i4 0f0f
+i1 i2 i3 i4 33aa
+i1 i2 i3 i4 3baa
+i1 i2 i3 i4 c070
+i1 i2 i3 i4 0000
+c1
+c2
+c3
+c4
+c5
+c6
+c7
+c8
+c9
+c10
+c11
+c12
+c13
+c14
+c15
+c16
+c17
+c18
+c19
+c20
+c21
+c22
+c23
+c24
+c25
+c26
+c27
+c28
+c29
+c30
+c31
+c32
+c33
+c34
+c35
+c36
+c37
+c38
+c39
+c40
+c41
+c42
+c43
+c44
+c45
+c46
+c47
+c48

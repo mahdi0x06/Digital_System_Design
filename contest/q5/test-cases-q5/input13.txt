@@ -1,0 +1,76 @@
+15 57 3
+81 62
+73 31
+41 48
+35 50
+46 14
+72 25
+75 69
+23 70
+3 59
+26 56
+37 8
+52 63
+17 81
+38 30
+32 84
+i4 i13 i12 i2
+i14 i15 i12 c1
+i13 c2 i1 i11
+c2 i2 i3 i7
+i11 i5 c4 i1
+c3 c5 c5 i12
+i10 i13 i3 i0
+i3 i8 i7 c1
+c8 c1 c2 c3
+c7 c3 i7 i14
+i11 i12 i14 c9
+c6 c3 c7 c1
+i4 i11 i0 i15
+i3 i9 i13 i2
+i3 c11 c8 i4
+i11 i9 i10 i14
+i13 c15 c7 c15
+i6 c13 c13 c5
+i4 c4 i2 i7
+i1 c6 i6 i10
+i15 c18 i11 c20
+i10 c6 c20 c12
+c14 i14 c10 i11
+i11 c12 c10 i1
+c24 i12 c13 c22
+c12 c9 i0 i13
+i13 c2 i4 c21
+i6 c19 i11 c8
+c5 i12 c14 i7
+c1 c27 c16 c18
+c25 c5 c23 c9
+c24 c10 c22 i7
+c7 c7 c14 c24
+i11 c28 c30 c4
+c24 c22 i5 c28
+i8 c5 i7 i15
+c4 i7 i11 c8
+c29 i9 c17 c9
+c11 c23 i8 c21
+c9 c12 i11 c16
+c25 c19 c29 c26
+i11 c20 i10 c16
+c3 i8 i11 c5
+c38 c13 c24 i3
+c40 c7 i0 c16
+i8 i12 c37 c9
+c46 c20 c17 c26
+c16 c11 c28 c16
+c38 c41 c47 c6
+i10 i3 c13 c22
+i4 c20 c13 c21
+c6 c43 c48 c50
+i14 i14 c19 c31
+i5 c41 c12 c39
+i13 c16 c23 i4
+c42 c18 c29 i11
+c41 i15 c15 c11
+75 44 c39
+21 78 c2
+26 26 i7

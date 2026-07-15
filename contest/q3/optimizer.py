@@ -260,5 +260,36 @@ def solve():
         out_str = " ".join(f"({c[0]},{c[1]},{c[2]})" for c in results[i])
         sys.stdout.write(out_str + "\n")
 
+def main():
+    if len(sys.argv) != 3:
+        print(
+            f"Usage: python3 {sys.argv[0]} <input_file> <output_file>",
+            file=sys.stderr
+        )
+        sys.exit(1)
+
+    input_path = sys.argv[1]
+    output_path = sys.argv[2]
+
+    old_stdin = sys.stdin
+    old_stdout = sys.stdout
+
+    try:
+        with open(input_path, "r") as input_file, \
+             open(output_path, "w") as output_file:
+
+            sys.stdin = input_file
+            sys.stdout = output_file
+            solve()
+
+    except OSError as error:
+        print(f"File error: {error}", file=sys.stderr)
+        sys.exit(1)
+
+    finally:
+        sys.stdin = old_stdin
+        sys.stdout = old_stdout
+
+
 if __name__ == "__main__":
-    solve()
+    main()

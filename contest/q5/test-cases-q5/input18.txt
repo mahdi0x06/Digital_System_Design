@@ -1,0 +1,162 @@
+19 138 4
+69 29
+103 11
+56 39
+46 52
+33 19
+38 1
+0 66
+104 97
+108 17
+44 36
+60 68
+1 88
+118 62
+96 61
+38 1
+98 55
+102 37
+76 29
+101 0
+i17 i11 i6 i13
+i17 i13 i12 i7
+i5 c1 i12 i12
+i7 i8 i2 i13
+c1 i7 i16 i19
+c3 c2 i8 i9
+c1 c4 i17 c6
+i8 i13 i6 i2
+i5 i4 i9 i3
+c1 i14 i19 i14
+i8 c3 i19 i15
+i6 i10 i0 i4
+i3 i1 i11 i6
+i18 i17 i8 c9
+i0 i14 i5 i9
+i0 c12 i13 c2
+c7 i19 c12 c4
+c10 i2 c2 i5
+i9 i3 i17 c6
+i4 c15 c11 i11
+i12 i16 c5 i0
+i7 i15 c5 c9
+i15 i2 i12 c10
+i6 c14 c23 i13
+c11 c5 c24 i19
+c1 i10 c21 i2
+c16 c14 i7 i16
+c11 c21 i19 i12
+c4 i3 c23 i13
+i7 i15 c21 c8
+c1 i0 i10 i17
+c18 i7 c6 c31
+i15 i0 i2 c18
+c31 c25 c11 c25
+c19 i9 c4 c30
+i5 i15 i10 c12
+i5 c24 c20 c2
+c29 c21 i3 i3
+c3 c22 i9 c25
+c15 c31 i6 i8
+c12 i14 c1 c16
+c31 c22 c29 c3
+c32 c38 c9 c27
+i12 i1 c25 c5
+c26 i17 c13 i5
+c43 c37 c18 c43
+c5 c4 c25 c22
+c40 c16 c1 i8
+c48 i19 c38 c18
+c14 c27 c39 i0
+c45 c29 c4 i2
+c27 c11 c22 i8
+c49 c30 c5 c48
+c44 c51 i19 c17
+c22 c33 c22 i14
+i12 c47 i8 i5
+i16 c3 i4 c6
+i13 c43 c5 i12
+i4 c54 c30 c43
+c48 c56 c13 i6
+c27 c9 c58 i9
+i1 c7 c43 i10
+c40 c62 i7 c27
+c52 c34 c28 i7
+c59 c15 c48 i5
+i9 c19 i9 c8
+c47 i12 i12 c10
+c49 c30 c5 c5
+c48 c65 c12 c53
+c61 c3 c52 c52
+c34 i13 c62 c54
+c26 c67 c39 c70
+c66 c35 i13 c2
+c4 c51 c32 c45
+c24 c65 c1 c49
+c57 c37 c26 c21
+c51 c22 c28 c33
+c62 c36 c73 c22
+c58 c11 c53 c50
+c8 c29 c79 c51
+c76 c13 c27 c38
+c38 c31 i0 c73
+i4 c17 c57 i2
+c47 i17 c19 i0
+c19 c9 c8 c21
+i2 c79 c69 c16
+c51 c46 c52 c54
+c54 i19 i12 i4
+c39 c26 i19 i17
+c14 c27 c55 c12
+c10 c13 c84 c19
+i11 c54 c32 c53
+c8 c74 i9 c73
+c22 c82 c42 c3
+c43 c86 c69 c70
+c54 c85 i12 c57
+c63 c19 i4 c74
+c84 c54 c29 i10
+c80 i7 c98 c79
+c23 c25 c93 c85
+c36 c34 c100 c92
+i15 c92 c79 c10
+c76 c64 c89 c58
+c99 i1 c62 c80
+c61 c29 i6 c20
+c48 i5 c21 c50
+c53 i19 c22 c45
+c70 c9 i19 i6
+c81 c95 c4 c37
+c91 c55 c81 c18
+c14 c67 c2 c102
+i12 c83 c48 c2
+c83 c109 c92 c14
+c15 c104 c31 c105
+c82 c31 c44 c43
+i18 c49 c91 c63
+c3 c9 c86 c89
+c74 c70 c29 c63
+c69 i6 c59 c24
+c70 c94 c18 c93
+i11 c40 c32 c76
+c20 c2 c9 i13
+c43 c18 c54 i3
+c68 c9 c59 c96
+c101 i5 c65 c34
+c118 c35 c33 c120
+c114 c47 c121 c104
+c17 i4 c77 c115
+i11 c46 c24 i15
+c53 c32 c50 i13
+c100 i2 i17 c80
+c50 c73 c8 i4
+c55 c79 c40 c78
+c111 c6 c61 c105
+c133 c117 c3 c28
+c31 c109 c98 c124
+i5 i10 c44 c116
+c59 c66 c106 c81
+95 20 i4
+44 87 c71
+45 80 c58
+30 64 c51

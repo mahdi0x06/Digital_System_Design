@@ -1,0 +1,79 @@
+66
+i1 i4 i7 i10 5155
+i3 i5 i10 i0 c000
+i4 i7 i9 i0 c000
+i4 i7 i8 i0 0033
+i2 i8 i0 i0 0f00
+c4 c5 i0 i0 f000
+i6 c2 c3 c6 00f0
+c1 c7 i0 i0 fff0
+i5 i9 i0 i0 000f
+i4 i7 i0 i0 f000
+c3 c6 c10 i0 0333
+i2 i5 c1 i0 0f03
+i1 i7 i0 i0 0f00
+i5 c13 i0 i0 00f0
+i2 i3 c9 c14 2303
+c11 c12 c15 i0 c000
+c1 c10 c12 i0 cf00
+i7 c9 c16 c17 0080
+i6 c4 c5 c18 bbff
+i3 i6 i0 i0 f0ff
+i10 c20 i0 i0 000f
+c6 c10 i0 i0 000f
+c7 c21 c22 i0 30ff
+i1 i4 i7 i9 0400
+i2 i3 i0 i0 00f0
+i4 i7 i9 i0 c000
+c1 c26 i0 i0 f000
+c25 c27 i0 i0 000f
+i4 i7 c14 c28 0400
+c4 c5 i0 i0 f000
+i2 c14 i0 i0 f000
+i2 i3 c9 c14 2303
+i5 c32 i0 i0 0f00
+i1 c24 c31 c33 2220
+c3 c6 c14 c34 0000
+i3 c17 c30 c35 008a
+c4 c36 i0 i0 0f00
+i1 c24 c29 c37 babb
+i2 i8 c3 c14 5057
+i9 c10 c12 c39 0045
+i5 c3 c6 c15 aaaa
+c22 c40 c41 i0 fff3
+i4 i7 i8 i0 cccc
+i3 i7 c4 c14 4c0c
+i5 c6 c43 c44 0011
+i3 i9 c3 i0 0f03
+i3 i5 c21 c46 4000
+i2 i3 c3 c9 1100
+i2 i7 i9 c1 0f0d
+i1 i4 i7 i0 0c00
+i9 c46 c49 c50 3370
+i1 i3 c51 i0 0ccc
+c14 c48 c52 i0 0333
+i3 i7 c14 c21 1505
+i2 c9 c26 i0 0cfc
+c12 c50 c55 i0 0333
+c10 c25 c27 c56 5151
+c43 c46 c50 c57 0004
+c5 c53 c54 c58 b0f0
+c20 c45 c47 c59 a0a0
+c3 c27 c44 i0 3333
+c30 c48 c54 i0 000c
+c13 c2 c4 c49 f5c4
+c2 c61 c62 c63 02a2
+i9 i10 c50 i0 33f3
+c9 c31 i0 i0 fff0
+c8
+c19
+c23
+c38
+c42
+c60
+c11
+c25
+c64
+c65
+c66
+c20

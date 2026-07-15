@@ -1,0 +1,16 @@
+12
+i2 i3 i4 i5 ffaa
+i2 i3 i4 i0 0000
+i1 i4 i5 c2 0000
+i1 i2 i4 i5 c800
+i2 c2 c4 i0 0300
+i5 c1 c3 c5 ff0e
+i2 i3 i5 i0 0030
+i1 i2 i4 c7 4505
+i1 i2 i4 i5 fafa
+i1 i2 i3 i5 feaa
+i1 i4 c3 c10 0000
+c9 c11 i0 i0 f0ff
+c6
+c8
+c12

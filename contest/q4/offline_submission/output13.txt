@@ -1,0 +1,54 @@
+33
+i14 i33 i34 i0 30f0
+i5 i32 i0 i0 00f0
+i25 i34 c2 i0 3303
+i20 i21 i22 i32 f5f5
+i1 i16 i0 i0 f000
+i14 i17 i20 c5 00f4
+i5 i23 c1 c6 ddd0
+i15 i20 i0 i0 ff00
+i4 i10 i13 c8 feff
+i20 i25 i34 i0 0303
+i14 i20 i23 i35 0000
+i14 i20 i0 i0 0f00
+i8 i10 c2 c12 1000
+i28 c11 c13 i0 3330
+i5 c10 c14 i0 3000
+i1 i15 i30 i0 00fc
+i5 i17 c8 c16 2fff
+i4 i8 c12 i0 ffff
+i8 i16 c16 i0 0c00
+i24 c5 c19 i0 3330
+i14 i33 i34 c10 20a0
+i1 i33 c21 i0 3303
+i30 c22 i0 i0 0fff
+i14 i20 i23 i35 1010
+i8 c2 c12 i0 3000
+c19 c22 c24 c25 0200
+i9 c11 i0 i0 000f
+i13 i0 i0 i0 ff00
+i31 i0 i0 i0 ff00
+i5 i0 i0 i0 ff00
+i20 i0 i0 i0 ff00
+i18 i0 i0 i0 ff00
+i3 i0 i0 i0 ff00
+c1
+i9
+c3
+c28
+c4
+c7
+c9
+c15
+c17
+c29
+c30
+c31
+c18
+c32
+c10
+c33
+c20
+c23
+c26
+c27

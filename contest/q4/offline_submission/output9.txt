@@ -1,0 +1,5 @@
+2
+i1 i0 i0 i0 ff00
+i1 i0 i0 i0 ffff
+c1
+c2

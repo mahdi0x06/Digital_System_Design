@@ -1,0 +1,132 @@
+116
+i4 i10 i0 i0 f000
+i9 i11 i0 i0 0f00
+i6 i10 c2 i0 0033
+i2 i9 i11 i0 f0f0
+i2 c3 c4 i0 0000
+i2 i9 i13 i0 00f3
+i6 c1 c6 i0 00cc
+i7 i9 c1 i0 0000
+c7 c8 i0 i0 000f
+i5 c3 i0 i0 f000
+i4 i7 i9 i0 0c00
+i4 c11 i0 i0 f000
+i9 c10 c12 i0 c000
+i5 i10 c13 i0 3303
+c1 c9 c14 i0 0300
+i7 i9 i11 i0 030f
+i3 c16 i0 i0 0f0f
+i10 c15 c17 i0 0c0f
+i6 i10 c6 i0 ccc0
+i1 i9 i0 i0 000f
+c19 c20 i0 i0 00ff
+i5 c16 i0 i0 000f
+i2 i4 c8 c22 1010
+i2 i5 i10 i0 0303
+c21 c23 c24 i0 0c00
+i4 i6 i10 c6 4444
+i4 i10 c26 i0 3333
+i2 i3 i12 c27 0000
+i4 c3 c25 c28 3333
+c1 c5 c18 c29 ffff
+i9 i10 i0 i0 000f
+i4 i10 c3 i0 ffff
+i6 i10 c16 i0 3330
+i11 c33 i0 i0 f000
+i2 i3 c31 i0 0303
+i13 c8 i0 i0 000f
+i4 i5 c35 c36 0001
+i3 c26 i0 i0 f000
+i4 c22 c38 i0 0333
+i6 i9 i10 c10 8080
+i4 i10 c10 c40 8a0a
+c22 c37 c39 c41 7770
+c31 c32 c34 c42 ffff
+i3 c11 i0 i0 0000
+i7 i11 c10 i0 0c00
+i9 i13 c45 i0 0003
+i2 i3 i13 c46 0808
+c44 c47 i0 i0 ff0f
+i1 i2 i3 i12 0000
+i3 c4 c11 c26 0040
+i2 i10 c14 i0 0303
+i7 i9 c51 i0 0003
+i4 i9 c10 c33 c400
+i4 i10 c19 c53 8888
+c50 c52 c54 i0 f300
+c9 c24 c49 c55 2000
+i9 c7 c12 c56 5450
+i12 c1 c9 i0 c0c0
+i5 i10 c2 c7 0080
+c24 c58 c59 i0 0c0f
+i4 i10 c20 i0 cccc
+i2 i10 c8 c61 4444
+i3 i4 c6 c26 0000
+c45 c63 i0 i0 f000
+c1 c6 c16 c64 4040
+c19 c20 c62 c65 2200
+c10 c52 i0 i0 f000
+i3 i13 c28 c67 eee0
+c54 c66 c68 i0 f333
+i2 c12 i0 i0 f000
+i10 c16 c35 c70 0010
+i5 c46 i0 i0 000f
+c28 c64 c67 c72 4000
+i9 c33 c71 c73 ddd0
+i10 c3 c53 i0 0000
+i9 i13 c12 c47 aa2a
+c17 c75 c76 i0 000c
+i5 i11 c16 i0 0003
+i3 c9 c45 c78 cc8c
+i3 c8 c27 c79 5555
+i3 c4 c77 c80 c400
+c74 c81 i0 i0 f000
+c64 c70 i0 i0 ff0f
+i10 c6 i0 i0 000f
+i12 c48 i0 i0 f000
+i2 i3 i12 c1 0000
+i3 i6 i10 i0 0c0c
+c1 c32 c38 i0 3000
+c31 c52 c87 c88 2000
+i10 c17 c86 c89 8a8a
+i13 c34 c85 c90 8000
+c36 c91 i0 i0 f0ff
+i4 i10 c10 c33 20a0
+i2 c2 c93 i0 3333
+c66 c94 i0 i0 00f0
+i5 c3 c4 i0 3fff
+c51 c61 c76 i0 c0cc
+i4 i10 i12 c8 8088
+c13 c85 c97 c98 0313
+i3 i13 c11 c40 000a
+c1 c6 c21 c100 e0a0
+c88 c101 c97 i0 0003
+i3 c70 c87 i0 cccc
+i3 i4 c6 c26 2233
+c32 c76 c87 c94 0200
+c103 c104 c105 c99 5551
+c52 c102 c106 i0 030f
+c38 c80 c99 c107 a2aa
+i10 c23 c70 c108 0000
+c6 c9 c44 i0 000c
+i12 c1 c14 i0 0c00
+i6 i10 c37 c72 0808
+i3 c20 c27 i0 0f0f
+c22 c51 c113 i0 c0cc
+c26 c112 c114 i0 ccc0
+c110 c111 c115 i0 00f3
+c30
+c43
+c48
+c57
+c60
+c69
+c82
+c83
+c84
+c92
+c95
+c39
+c96
+c109
+c116
