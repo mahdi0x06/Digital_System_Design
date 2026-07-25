@@ -163,7 +163,7 @@ module q4_tb;
         // FSM should skip SHIFT and go straight to DONE
         wait(valid); 
         
-        @(negedge clk); // <---- فقط همین یک خط رو اضافه کن! (صبر برای پایداری داده)
+        @(negedge clk);
         
         if (crc_out === 8'h00)
             $display("(G) Correct! Output is 8'h00 for length 0.");
